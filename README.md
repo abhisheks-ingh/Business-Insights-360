@@ -2,6 +2,12 @@
 
 An interactive Power BI business intelligence report that brings executive, finance, sales, marketing, supply-chain and support performance into one reporting experience.
 
+## Live interactive report
+
+**[Open the Business Insights 360 Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZmM0NTRiMDMtZDM3OC00ZDkwLWI3NTMtNGFlNDgwNzI4MWU1IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)**
+
+> **Public-access reminder:** This is a Power BI “view” link. If it was created using Publish to web, anyone on the internet may be able to view and share the report without signing in. Only keep it here if the report contains no private, confidential or personal information and you have permission to publish its data. See [Microsoft's Publish to web guidance](https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-publish-to-web).
+
 > **Project status:** Portfolio documentation and dashboard screenshots are published. The screenshots represent the report at the filters and reporting period shown; they are not live business results.
 
 ## Dashboard at a glance
@@ -48,7 +54,7 @@ Support-related reporting available in the project.
 
 ## Data model
 
-The model screenshot shows descriptive tables such as `dim_product`, `dim_customer`, `dim_date` and `dim_market), along with business tables including `fact_actual_estimates`, `fact_forecast_monthly`, `post_invoice_deductions`, `manufacturing_cost`, `freight_cost`, `operational_expenses` and `marketshare`.
+The model screenshot shows descriptive tables such as `dim_product`, `dim_customer`, `dim_date` and `dim_market`, along with business tables including `fact_actual_estimates`, `fact_forecast_monthly`, `post_invoice_deductions`, `manufacturing_cost`, `freight_cost`, `operational_expenses` and `marketshare`.
 
 ![Power BI data model](Dashboard/data-model.png)
 
@@ -119,7 +125,7 @@ Business-Insights-360/
 
 ## How to explore
 
-1. Open the report in Power BI Desktop, or use the published report link if one has been provided.
+1. Open the [live Power BI report](https://app.powerbi.com/view?r=eyJrIjoiZmM0NTRiMDMtZDM3OC00ZDkwLWI3NTMtNGFlNDgwNzI4MWU1IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9).
 2. Start with Executive View for the overall performance snapshot.
 3. Apply slicers for region, market, customer, segment/category, fiscal year or quarter.
 4. Move between the functional report pages to investigate the selected view.
