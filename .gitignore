@@ -1,0 +1,25 @@
+# Power BI temporary and local cache files
+*.tmp
+*.temp
+*.cache
+*.log
+*.bak
+~$*
+
+# Power BI local working files (keep the intentional .pbix project if you choose to publish it)
+**/.pbi/
+**/AnalysisServicesWorkspace/
+**/DataModel*
+**/LocalSettings.json
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Personal environment files
+.env
+.env.*
+!.env.example
