@@ -25,21 +25,14 @@ The report is intended to help business stakeholders move from a high-level perf
 ## Intended audience
 Business leaders, finance teams, sales and marketing analysts, supply-chain teams and recruiters reviewing a business intelligence portfolio project.
 
-## Tools and project scope
-- Microsoft Power BI for report navigation, visuals and analysis.
-- A Power BI data model containing descriptive dimensions and business fact tables.
-- DAX measures are represented in the report's measure table.
-
-Do not claim SQL, Python, Power Query, ETL automation or a particular source-system integration unless those elements are present in the project files and can be demonstrated.
+## Tools
+- SQL and Excel as data sources.
+- Power Query for data transformation.
+- Power BI for data modelling, DAX measures, visuals and report navigation.
 
 ## How to explore
-1. Open the PBIX in Power BI Desktop, if the file is available to you.
+1. Open the live Power BI report linked in the README.
 2. Begin with Executive View to understand the overall reporting layout.
 3. Change the available fiscal and business-dimension filters.
 4. Use the Finance, Sales, Marketing and Supply Chain pages to investigate the selected context.
 5. Compare results only when the same filters and reporting period are applied.
-
-## Evidence and limitations
-The repository README records a screenshot snapshot with **2022 Est** selected: Net Sales of **$3.74bn**, Gross Margin of **38.08%**, Net Profit of **-13.98%** and Forecast Accuracy of **81.17%**. These values are a screenshot-specific example, not current company results or a claim about live business performance.
-
-Screenshots alone do not establish exact DAX formulas, source-system lineage, refresh schedules, row-level security, relationship cardinalities or the grain of every fact table. Verify those details in the PBIX before documenting them as facts.
