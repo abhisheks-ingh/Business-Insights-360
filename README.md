@@ -1,4 +1,4 @@
-# Business Insights 360 | Power BI Portfolio Project
+# Business Insights 360
 
 An interactive Power BI business intelligence report that brings executive, finance, sales, marketing, supply-chain and support performance into one reporting experience.
 
