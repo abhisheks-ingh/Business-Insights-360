@@ -45,7 +45,7 @@ Performance analysis across segments, regions, markets and customers.
 ### Supply Chain View
 Forecast accuracy, net error, absolute error and inventory-risk indicators.
 
-![Supply chain dashboard](Dashboard/supply-chain-view.png)
+![Supply chain dashboard](Dashboard/Supply-chain-view.png)
 
 ### Support View
 Support-related reporting available in the project.
@@ -106,7 +106,7 @@ Business-Insights-360/
 │   ├── marketing-view.png
 │   ├── sales-view.png
 │   ├── support-view.png
-│   └── supply-chain-view.png
+│   └── Supply-chain-view.png
 ├── Documentation/
 │   ├── project-overview.md
 │   ├── data-model.md
